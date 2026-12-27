@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "canvas": 256,
+  "notes": "Tüm PNG'ler şeffaf arka planlı, 256x256 kare tuvalde kabul edilir. Yeni assetler için yolları burada güncellemeniz yeterli. Can ve rozetler PNG içine gömülmez; arayüzde ayrı katman olarak çizilir.",
+  "assets": {
+    "piece.w_pawn": "pieces/w_pawn.png",
+    "piece.w_rook": "pieces/w_rook.png",
+    "piece.w_knight": "pieces/w_knight.png",
+    "piece.w_bishop": "pieces/w_bishop.png",
+    "piece.w_queen": "pieces/w_queen.png",
+    "piece.w_king": "pieces/w_king.png",
+    "piece.b_pawn": "pieces/b_pawn.png",
+    "piece.b_rook": "pieces/b_rook.png",
+    "piece.b_knight": "pieces/b_knight.png",
+    "piece.b_bishop": "pieces/b_bishop.png",
+    "piece.b_queen": "pieces/b_queen.png",
+    "piece.b_king": "pieces/b_king.png",
+    "effect.mine_explode": "effects/mine_explode.png",
+    "ui.heart_full": "ui/heart_full.png",
+    "ui.heart_empty": "ui/heart_empty.png",
+    "ui.badge_stun": "ui/badge_stun.png",
+    "ui.badge_lock": "ui/badge_lock.png",
+    "ui.badge_recoil": "ui/badge_recoil.png",
+    "ui.lobby_bg": "ui/lobby_bg.webp",
+    "ui.room_bg": "ui/room_bg.webp",
+    "ui.table_bg": "ui/table_bg.webp",
+    "ui.board_bg": "ui/board_bg.webp"
+  }
+}

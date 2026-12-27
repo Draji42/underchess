@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: underchess
+    runtime: node
+    plan: free
+    healthCheckPath: /api/health
+    buildCommand: npm install && npm run build
+    startCommand: npm run server
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: CLIENT_ORIGIN
+        value: "*"
